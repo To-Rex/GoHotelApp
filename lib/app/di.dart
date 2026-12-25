@@ -12,6 +12,7 @@ import '../core/storage/token_store.dart';
 import '../features/auth/data/auth_repository.dart';
 import '../features/auth/data/face_repository.dart';
 import '../features/chat/data/chat_repository.dart';
+import '../features/hostess/data/hostess_repository.dart';
 import '../features/housekeeper/rooms/data/rooms_repository.dart';
 import '../features/housekeeper/tasks/data/tasks_repository.dart';
 import '../features/management/data/management_repository.dart';
@@ -97,5 +98,9 @@ Future<void> configureDependencies() async {
   // Boshqaruv (admin/menejer): puls, xonalar xaritasi, jamoa, murojaatlar
   getIt.registerLazySingleton<ManagementRepository>(
     () => ManagementRepository(getIt()),
+  );
+  // Hostes: mijoz kirdi / chiqdi / xona tozalandi
+  getIt.registerLazySingleton<HostessRepository>(
+    () => HostessRepository(getIt()),
   );
 }

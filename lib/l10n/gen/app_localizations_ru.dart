@@ -1984,4 +1984,131 @@ class SRu extends S {
 
   @override
   String get debtTakeBeforeLeave => 'Примите оплату до отъезда гостя';
+
+  @override
+  String get roleHostess => 'Хостес';
+
+  @override
+  String get hostessSearchHint => 'Номер комнаты или имя гостя';
+
+  @override
+  String get hostessArrivalsTitle => 'Ожидается заезд';
+
+  @override
+  String get hostessArrivalsEmpty => 'Сейчас ожидаемых гостей нет';
+
+  @override
+  String get hostessInHouseTitle => 'В отеле';
+
+  @override
+  String get hostessInHouseEmpty => 'Сейчас в отеле нет гостей';
+
+  @override
+  String get hostessCleaningTitle => 'Уборка';
+
+  @override
+  String get hostessCleaningEmpty => 'Нет комнат на уборке';
+
+  @override
+  String get hostessNothingFound => 'Ничего не найдено';
+
+  @override
+  String get hostessArrivedAction => 'Гость заехал';
+
+  @override
+  String get hostessDepartedAction => 'Гость выехал';
+
+  @override
+  String get hostessCleanedAction => 'Комната убрана';
+
+  @override
+  String hostessRoomNotReady(String status) {
+    return 'Комната не готова: $status';
+  }
+
+  @override
+  String hostessCheckoutAt(String when) {
+    return 'Выезд: $when';
+  }
+
+  @override
+  String get hostessDebtBadge =>
+      'Есть неоплаченный счёт — направьте на ресепшн';
+
+  @override
+  String get hostessNoCleaningTask => 'Нет задачи на уборку';
+
+  @override
+  String get hostessNoCleaner => 'Горничная не назначена';
+
+  @override
+  String hostessCleanerWorking(String who, int percent) {
+    return '$who — убирает ($percent%)';
+  }
+
+  @override
+  String hostessCleanerWaiting(String who) {
+    return '$who — ещё не начата';
+  }
+
+  @override
+  String hostessArrivedConfirm(String room) {
+    return 'Комната $room: гость заехал?';
+  }
+
+  @override
+  String get hostessArrivedBody =>
+      'После подтверждения гость будет отмечен как заселённый, а комната — как занятая.';
+
+  @override
+  String hostessDepartedConfirm(String room) {
+    return 'Комната $room: гость выехал?';
+  }
+
+  @override
+  String get hostessDepartedBody =>
+      'После подтверждения комната перейдёт на уборку, а горничная получит задачу.';
+
+  @override
+  String hostessCleanedConfirm(String room) {
+    return 'Комната $room: убрана?';
+  }
+
+  @override
+  String get hostessCleanedBody =>
+      'После подтверждения задача на уборку будет завершена, а комната освободится.';
+
+  @override
+  String get hostessDebtWarning =>
+      'У гостя есть неоплаченный счёт. По возможности сначала направьте его на ресепшн. После подтверждения ресепшн сразу получит уведомление.';
+
+  @override
+  String hostessArrivedDone(String room) {
+    return 'Комната $room: заезд гостя подтверждён';
+  }
+
+  @override
+  String hostessDepartedDone(String room) {
+    return 'Комната $room: выезд гостя подтверждён, комната передана на уборку';
+  }
+
+  @override
+  String hostessDepartedDebtDone(String room) {
+    return 'Комната $room: выезд гостя подтверждён. Ресепшн уведомлён о неоплаченном счёте';
+  }
+
+  @override
+  String hostessCleanedDone(String room) {
+    return 'Комната $room: уборка подтверждена';
+  }
+
+  @override
+  String get hostessErrNotReady =>
+      'Комната ещё не готова: предыдущий гость не выехал или комната убирается';
+
+  @override
+  String get hostessErrNotYet => 'Дата заезда ещё не наступила';
+
+  @override
+  String get hostessErrStale => 'Статус изменился — список обновлён';
 }

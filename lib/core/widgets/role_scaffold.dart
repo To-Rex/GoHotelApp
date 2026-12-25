@@ -28,6 +28,7 @@ class RoleScaffold extends StatefulWidget {
     required this.roleLabel,
     required this.roleIcon,
     this.body,
+    this.onRefresh,
   });
 
   final String Function(BuildContext) roleLabel;
@@ -35,6 +36,9 @@ class RoleScaffold extends StatefulWidget {
 
   /// Rolning o'z bosh sahifasi. null bo'lsa "tez orada" ko'rsatiladi.
   final Widget? body;
+
+  /// Appbar'dagi "yangilash" rolning o'z tabida nimani yangilashi.
+  final VoidCallback? onRefresh;
 
   @override
   State<RoleScaffold> createState() => _RoleScaffoldState();
@@ -45,6 +49,8 @@ class _RoleScaffoldState extends State<RoleScaffold> {
 
   void _refreshCurrent(BuildContext context) {
     switch (_index) {
+      case 0:
+        widget.onRefresh?.call();
       case 1:
         context.read<ChatCubit>().load(silent: true);
       case 2:

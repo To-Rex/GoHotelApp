@@ -84,6 +84,44 @@ void main() {
       expect(RoleRegistry.resolve(user).id, 'maintenance');
     });
 
+    test('hostes: faqat hostess.* ruxsatlari bilan', () {
+      // Frontend'dagi "Hostes" shabloni bilan bir xil to'plam.
+      final user = _user(
+        permissions: [
+          'hostess.check_in',
+          'hostess.check_out',
+          'hostess.room_clean',
+        ],
+      );
+      expect(RoleRegistry.resolve(user).id, 'hostess');
+      // Uch ruxsatdan bittasi ham yetarli
+      expect(
+        RoleRegistry.resolve(_user(permissions: ['hostess.room_clean'])).id,
+        'hostess',
+      );
+    });
+
+    test('hostes ruxsati qo\'shimcha berilsa, o\'z bo\'limi o\'zgarmaydi', () {
+      expect(
+        RoleRegistry.resolve(
+          _user(
+            permissions: [
+              'room.status.update',
+              'housekeeping.task.update',
+              'hostess.room_clean',
+            ],
+          ),
+        ).id,
+        'housekeeper',
+      );
+      expect(
+        RoleRegistry.resolve(
+          _user(permissions: ['reservation.create', 'hostess.check_in']),
+        ).id,
+        'reception',
+      );
+    });
+
     test('admin har doim admin', () {
       expect(RoleRegistry.resolve(_user(userType: 'ADMIN')).id, 'admin');
       expect(RoleRegistry.resolve(_user(userType: 'SUPER_ADMIN')).id, 'admin');

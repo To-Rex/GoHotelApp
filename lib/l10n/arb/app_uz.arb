@@ -1214,5 +1214,118 @@
     }
   },
   "debtLeftWithDebt": "Mehmon qarz bilan chiqib ketgan",
-  "debtTakeBeforeLeave": "Mehmon ketmasidan oldin to'lovni oling"
+  "debtTakeBeforeLeave": "Mehmon ketmasidan oldin to'lovni oling",
+  "roleHostess": "Hostes",
+  "hostessSearchHint": "Xona raqami yoki mehmon ismi",
+  "hostessArrivalsTitle": "Kelishi kutilmoqda",
+  "hostessArrivalsEmpty": "Hozir kutilayotgan mehmon yo'q",
+  "hostessInHouseTitle": "Mehmonxonada",
+  "hostessInHouseEmpty": "Hozir mehmonxonada mehmon yo'q",
+  "hostessCleaningTitle": "Tozalanmoqda",
+  "hostessCleaningEmpty": "Tozalanayotgan xona yo'q",
+  "hostessNothingFound": "Hech narsa topilmadi",
+  "hostessArrivedAction": "Mijoz kirdi",
+  "hostessDepartedAction": "Mijoz chiqdi",
+  "hostessCleanedAction": "Xona tozalandi",
+  "hostessRoomNotReady": "Xona tayyor emas: {status}",
+  "@hostessRoomNotReady": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessCheckoutAt": "Chiqish: {when}",
+  "@hostessCheckoutAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessDebtBadge": "To'lanmagan hisob bor — qabulxonaga yo'naltiring",
+  "hostessNoCleaningTask": "Tozalash vazifasi yo'q",
+  "hostessNoCleaner": "Farrosh biriktirilmagan",
+  "hostessCleanerWorking": "{who} — tozalamoqda ({percent}%)",
+  "@hostessCleanerWorking": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "hostessCleanerWaiting": "{who} — hali boshlamagan",
+  "@hostessCleanerWaiting": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessArrivedConfirm": "{room}-xona: mijoz kirdimi?",
+  "@hostessArrivedConfirm": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessArrivedBody": "Tasdiqlasangiz, mehmon joylashgan va xona band deb belgilanadi.",
+  "hostessDepartedConfirm": "{room}-xona: mijoz chiqdimi?",
+  "@hostessDepartedConfirm": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessDepartedBody": "Tasdiqlasangiz, xona tozalashga o'tadi va farroshga vazifa boradi.",
+  "hostessCleanedConfirm": "{room}-xona: tozalandimi?",
+  "@hostessCleanedConfirm": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessCleanedBody": "Tasdiqlasangiz, tozalash vazifasi yakunlanadi va xona bo'shaydi.",
+  "hostessDebtWarning": "Mehmonning to'lanmagan hisobi bor. Iloji bo'lsa, avval uni qabulxonaga yo'naltiring. Tasdiqlasangiz, qabulxonaga darhol xabar boradi.",
+  "hostessArrivedDone": "{room}-xona: mijoz kirgani tasdiqlandi",
+  "@hostessArrivedDone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessDepartedDone": "{room}-xona: mijoz chiqqani tasdiqlandi, xona tozalashga o'tdi",
+  "@hostessDepartedDone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessDepartedDebtDone": "{room}-xona: mijoz chiqqani tasdiqlandi. To'lanmagan hisob haqida qabulxonaga xabar berildi",
+  "@hostessDepartedDebtDone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessCleanedDone": "{room}-xona: tozalangani tasdiqlandi",
+  "@hostessCleanedDone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hostessErrNotReady": "Xona hali tayyor emas: oldingi mehmon chiqmagan yoki xona tozalanmoqda",
+  "hostessErrNotYet": "Kirish sanasi hali kelmagan",
+  "hostessErrStale": "Holat o'zgargan — ro'yxat yangilandi"
 }

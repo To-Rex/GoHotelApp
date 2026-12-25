@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../features/admin/admin_home_page.dart';
 import '../../features/auth/domain/staff_user.dart';
 import '../../features/configurator/configurator_home_page.dart';
+import '../../features/hostess/hostess_home_page.dart';
 import '../../features/housekeeper/home/housekeeper_shell.dart';
 import '../../features/maintenance/maintenance_home_page.dart';
 import '../../features/manager/manager_home_page.dart';
@@ -87,6 +88,15 @@ abstract final class RoleRegistry {
           u.hasPermission('room.status.update'),
       homeBuilder: HousekeeperShell.new,
       label: (l10n) => l10n.roleHousekeeper,
+    ),
+    RoleModule(
+      id: 'hostess',
+      // Eng oxirida: hostes ruxsati boshqa rolga qo'shimcha berilgan bo'lsa,
+      // xodimning odatdagi bo'limi o'zgarmaydi (server ham shunday
+      // tasniflaydi) — bu ekran sof hostesga ochiladi.
+      matches: (u) => u.hasPermission('hostess.*'),
+      homeBuilder: HostessHomePage.new,
+      label: (l10n) => l10n.roleHostess,
     ),
   ];
 

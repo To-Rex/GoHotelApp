@@ -1980,4 +1980,131 @@ class SUz extends S {
 
   @override
   String get debtTakeBeforeLeave => 'Mehmon ketmasidan oldin to\'lovni oling';
+
+  @override
+  String get roleHostess => 'Hostes';
+
+  @override
+  String get hostessSearchHint => 'Xona raqami yoki mehmon ismi';
+
+  @override
+  String get hostessArrivalsTitle => 'Kelishi kutilmoqda';
+
+  @override
+  String get hostessArrivalsEmpty => 'Hozir kutilayotgan mehmon yo\'q';
+
+  @override
+  String get hostessInHouseTitle => 'Mehmonxonada';
+
+  @override
+  String get hostessInHouseEmpty => 'Hozir mehmonxonada mehmon yo\'q';
+
+  @override
+  String get hostessCleaningTitle => 'Tozalanmoqda';
+
+  @override
+  String get hostessCleaningEmpty => 'Tozalanayotgan xona yo\'q';
+
+  @override
+  String get hostessNothingFound => 'Hech narsa topilmadi';
+
+  @override
+  String get hostessArrivedAction => 'Mijoz kirdi';
+
+  @override
+  String get hostessDepartedAction => 'Mijoz chiqdi';
+
+  @override
+  String get hostessCleanedAction => 'Xona tozalandi';
+
+  @override
+  String hostessRoomNotReady(String status) {
+    return 'Xona tayyor emas: $status';
+  }
+
+  @override
+  String hostessCheckoutAt(String when) {
+    return 'Chiqish: $when';
+  }
+
+  @override
+  String get hostessDebtBadge =>
+      'To\'lanmagan hisob bor — qabulxonaga yo\'naltiring';
+
+  @override
+  String get hostessNoCleaningTask => 'Tozalash vazifasi yo\'q';
+
+  @override
+  String get hostessNoCleaner => 'Farrosh biriktirilmagan';
+
+  @override
+  String hostessCleanerWorking(String who, int percent) {
+    return '$who — tozalamoqda ($percent%)';
+  }
+
+  @override
+  String hostessCleanerWaiting(String who) {
+    return '$who — hali boshlamagan';
+  }
+
+  @override
+  String hostessArrivedConfirm(String room) {
+    return '$room-xona: mijoz kirdimi?';
+  }
+
+  @override
+  String get hostessArrivedBody =>
+      'Tasdiqlasangiz, mehmon joylashgan va xona band deb belgilanadi.';
+
+  @override
+  String hostessDepartedConfirm(String room) {
+    return '$room-xona: mijoz chiqdimi?';
+  }
+
+  @override
+  String get hostessDepartedBody =>
+      'Tasdiqlasangiz, xona tozalashga o\'tadi va farroshga vazifa boradi.';
+
+  @override
+  String hostessCleanedConfirm(String room) {
+    return '$room-xona: tozalandimi?';
+  }
+
+  @override
+  String get hostessCleanedBody =>
+      'Tasdiqlasangiz, tozalash vazifasi yakunlanadi va xona bo\'shaydi.';
+
+  @override
+  String get hostessDebtWarning =>
+      'Mehmonning to\'lanmagan hisobi bor. Iloji bo\'lsa, avval uni qabulxonaga yo\'naltiring. Tasdiqlasangiz, qabulxonaga darhol xabar boradi.';
+
+  @override
+  String hostessArrivedDone(String room) {
+    return '$room-xona: mijoz kirgani tasdiqlandi';
+  }
+
+  @override
+  String hostessDepartedDone(String room) {
+    return '$room-xona: mijoz chiqqani tasdiqlandi, xona tozalashga o\'tdi';
+  }
+
+  @override
+  String hostessDepartedDebtDone(String room) {
+    return '$room-xona: mijoz chiqqani tasdiqlandi. To\'lanmagan hisob haqida qabulxonaga xabar berildi';
+  }
+
+  @override
+  String hostessCleanedDone(String room) {
+    return '$room-xona: tozalangani tasdiqlandi';
+  }
+
+  @override
+  String get hostessErrNotReady =>
+      'Xona hali tayyor emas: oldingi mehmon chiqmagan yoki xona tozalanmoqda';
+
+  @override
+  String get hostessErrNotYet => 'Kirish sanasi hali kelmagan';
+
+  @override
+  String get hostessErrStale => 'Holat o\'zgargan — ro\'yxat yangilandi';
 }

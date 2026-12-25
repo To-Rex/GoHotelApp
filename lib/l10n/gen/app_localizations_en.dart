@@ -1982,4 +1982,131 @@ class SEn extends S {
 
   @override
   String get debtTakeBeforeLeave => 'Take the payment before the guest leaves';
+
+  @override
+  String get roleHostess => 'Hostess';
+
+  @override
+  String get hostessSearchHint => 'Room number or guest name';
+
+  @override
+  String get hostessArrivalsTitle => 'Expected arrivals';
+
+  @override
+  String get hostessArrivalsEmpty => 'No guests are expected right now';
+
+  @override
+  String get hostessInHouseTitle => 'In house';
+
+  @override
+  String get hostessInHouseEmpty => 'No guests in house right now';
+
+  @override
+  String get hostessCleaningTitle => 'Being cleaned';
+
+  @override
+  String get hostessCleaningEmpty => 'No rooms are being cleaned';
+
+  @override
+  String get hostessNothingFound => 'Nothing found';
+
+  @override
+  String get hostessArrivedAction => 'Guest arrived';
+
+  @override
+  String get hostessDepartedAction => 'Guest left';
+
+  @override
+  String get hostessCleanedAction => 'Room cleaned';
+
+  @override
+  String hostessRoomNotReady(String status) {
+    return 'Room not ready: $status';
+  }
+
+  @override
+  String hostessCheckoutAt(String when) {
+    return 'Check-out: $when';
+  }
+
+  @override
+  String get hostessDebtBadge => 'Unpaid bill — send the guest to reception';
+
+  @override
+  String get hostessNoCleaningTask => 'No cleaning task';
+
+  @override
+  String get hostessNoCleaner => 'No housekeeper assigned';
+
+  @override
+  String hostessCleanerWorking(String who, int percent) {
+    return '$who — cleaning ($percent%)';
+  }
+
+  @override
+  String hostessCleanerWaiting(String who) {
+    return '$who — not started yet';
+  }
+
+  @override
+  String hostessArrivedConfirm(String room) {
+    return 'Room $room: has the guest arrived?';
+  }
+
+  @override
+  String get hostessArrivedBody =>
+      'Once confirmed, the guest is marked as checked in and the room as occupied.';
+
+  @override
+  String hostessDepartedConfirm(String room) {
+    return 'Room $room: has the guest left?';
+  }
+
+  @override
+  String get hostessDepartedBody =>
+      'Once confirmed, the room goes to cleaning and the housekeeper gets a task.';
+
+  @override
+  String hostessCleanedConfirm(String room) {
+    return 'Room $room: has it been cleaned?';
+  }
+
+  @override
+  String get hostessCleanedBody =>
+      'Once confirmed, the cleaning task is completed and the room becomes available.';
+
+  @override
+  String get hostessDebtWarning =>
+      'The guest has an unpaid bill. If possible, send them to reception first. Once you confirm, reception is notified immediately.';
+
+  @override
+  String hostessArrivedDone(String room) {
+    return 'Room $room: guest arrival confirmed';
+  }
+
+  @override
+  String hostessDepartedDone(String room) {
+    return 'Room $room: guest departure confirmed, the room went to cleaning';
+  }
+
+  @override
+  String hostessDepartedDebtDone(String room) {
+    return 'Room $room: guest departure confirmed. Reception has been notified about the unpaid bill';
+  }
+
+  @override
+  String hostessCleanedDone(String room) {
+    return 'Room $room: cleaning confirmed';
+  }
+
+  @override
+  String get hostessErrNotReady =>
+      'The room is not ready yet: the previous guest has not left or the room is being cleaned';
+
+  @override
+  String get hostessErrNotYet => 'The check-in date has not come yet';
+
+  @override
+  String get hostessErrStale =>
+      'The status has changed — the list was refreshed';
 }

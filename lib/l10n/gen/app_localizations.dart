@@ -3613,6 +3613,204 @@ abstract class S {
   /// In uz, this message translates to:
   /// **'Mehmon ketmasidan oldin to\'lovni oling'**
   String get debtTakeBeforeLeave;
+
+  /// No description provided for @roleHostess.
+  ///
+  /// In uz, this message translates to:
+  /// **'Hostes'**
+  String get roleHostess;
+
+  /// No description provided for @hostessSearchHint.
+  ///
+  /// In uz, this message translates to:
+  /// **'Xona raqami yoki mehmon ismi'**
+  String get hostessSearchHint;
+
+  /// No description provided for @hostessArrivalsTitle.
+  ///
+  /// In uz, this message translates to:
+  /// **'Kelishi kutilmoqda'**
+  String get hostessArrivalsTitle;
+
+  /// No description provided for @hostessArrivalsEmpty.
+  ///
+  /// In uz, this message translates to:
+  /// **'Hozir kutilayotgan mehmon yo\'q'**
+  String get hostessArrivalsEmpty;
+
+  /// No description provided for @hostessInHouseTitle.
+  ///
+  /// In uz, this message translates to:
+  /// **'Mehmonxonada'**
+  String get hostessInHouseTitle;
+
+  /// No description provided for @hostessInHouseEmpty.
+  ///
+  /// In uz, this message translates to:
+  /// **'Hozir mehmonxonada mehmon yo\'q'**
+  String get hostessInHouseEmpty;
+
+  /// No description provided for @hostessCleaningTitle.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tozalanmoqda'**
+  String get hostessCleaningTitle;
+
+  /// No description provided for @hostessCleaningEmpty.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tozalanayotgan xona yo\'q'**
+  String get hostessCleaningEmpty;
+
+  /// No description provided for @hostessNothingFound.
+  ///
+  /// In uz, this message translates to:
+  /// **'Hech narsa topilmadi'**
+  String get hostessNothingFound;
+
+  /// No description provided for @hostessArrivedAction.
+  ///
+  /// In uz, this message translates to:
+  /// **'Mijoz kirdi'**
+  String get hostessArrivedAction;
+
+  /// No description provided for @hostessDepartedAction.
+  ///
+  /// In uz, this message translates to:
+  /// **'Mijoz chiqdi'**
+  String get hostessDepartedAction;
+
+  /// No description provided for @hostessCleanedAction.
+  ///
+  /// In uz, this message translates to:
+  /// **'Xona tozalandi'**
+  String get hostessCleanedAction;
+
+  /// No description provided for @hostessRoomNotReady.
+  ///
+  /// In uz, this message translates to:
+  /// **'Xona tayyor emas: {status}'**
+  String hostessRoomNotReady(String status);
+
+  /// No description provided for @hostessCheckoutAt.
+  ///
+  /// In uz, this message translates to:
+  /// **'Chiqish: {when}'**
+  String hostessCheckoutAt(String when);
+
+  /// No description provided for @hostessDebtBadge.
+  ///
+  /// In uz, this message translates to:
+  /// **'To\'lanmagan hisob bor — qabulxonaga yo\'naltiring'**
+  String get hostessDebtBadge;
+
+  /// No description provided for @hostessNoCleaningTask.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tozalash vazifasi yo\'q'**
+  String get hostessNoCleaningTask;
+
+  /// No description provided for @hostessNoCleaner.
+  ///
+  /// In uz, this message translates to:
+  /// **'Farrosh biriktirilmagan'**
+  String get hostessNoCleaner;
+
+  /// No description provided for @hostessCleanerWorking.
+  ///
+  /// In uz, this message translates to:
+  /// **'{who} — tozalamoqda ({percent}%)'**
+  String hostessCleanerWorking(String who, int percent);
+
+  /// No description provided for @hostessCleanerWaiting.
+  ///
+  /// In uz, this message translates to:
+  /// **'{who} — hali boshlamagan'**
+  String hostessCleanerWaiting(String who);
+
+  /// No description provided for @hostessArrivedConfirm.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: mijoz kirdimi?'**
+  String hostessArrivedConfirm(String room);
+
+  /// No description provided for @hostessArrivedBody.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tasdiqlasangiz, mehmon joylashgan va xona band deb belgilanadi.'**
+  String get hostessArrivedBody;
+
+  /// No description provided for @hostessDepartedConfirm.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: mijoz chiqdimi?'**
+  String hostessDepartedConfirm(String room);
+
+  /// No description provided for @hostessDepartedBody.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tasdiqlasangiz, xona tozalashga o\'tadi va farroshga vazifa boradi.'**
+  String get hostessDepartedBody;
+
+  /// No description provided for @hostessCleanedConfirm.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: tozalandimi?'**
+  String hostessCleanedConfirm(String room);
+
+  /// No description provided for @hostessCleanedBody.
+  ///
+  /// In uz, this message translates to:
+  /// **'Tasdiqlasangiz, tozalash vazifasi yakunlanadi va xona bo\'shaydi.'**
+  String get hostessCleanedBody;
+
+  /// No description provided for @hostessDebtWarning.
+  ///
+  /// In uz, this message translates to:
+  /// **'Mehmonning to\'lanmagan hisobi bor. Iloji bo\'lsa, avval uni qabulxonaga yo\'naltiring. Tasdiqlasangiz, qabulxonaga darhol xabar boradi.'**
+  String get hostessDebtWarning;
+
+  /// No description provided for @hostessArrivedDone.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: mijoz kirgani tasdiqlandi'**
+  String hostessArrivedDone(String room);
+
+  /// No description provided for @hostessDepartedDone.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: mijoz chiqqani tasdiqlandi, xona tozalashga o\'tdi'**
+  String hostessDepartedDone(String room);
+
+  /// No description provided for @hostessDepartedDebtDone.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: mijoz chiqqani tasdiqlandi. To\'lanmagan hisob haqida qabulxonaga xabar berildi'**
+  String hostessDepartedDebtDone(String room);
+
+  /// No description provided for @hostessCleanedDone.
+  ///
+  /// In uz, this message translates to:
+  /// **'{room}-xona: tozalangani tasdiqlandi'**
+  String hostessCleanedDone(String room);
+
+  /// No description provided for @hostessErrNotReady.
+  ///
+  /// In uz, this message translates to:
+  /// **'Xona hali tayyor emas: oldingi mehmon chiqmagan yoki xona tozalanmoqda'**
+  String get hostessErrNotReady;
+
+  /// No description provided for @hostessErrNotYet.
+  ///
+  /// In uz, this message translates to:
+  /// **'Kirish sanasi hali kelmagan'**
+  String get hostessErrNotYet;
+
+  /// No description provided for @hostessErrStale.
+  ///
+  /// In uz, this message translates to:
+  /// **'Holat o\'zgargan — ro\'yxat yangilandi'**
+  String get hostessErrStale;
 }
 
 class _SDelegate extends LocalizationsDelegate<S> {

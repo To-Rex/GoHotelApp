@@ -17,13 +17,16 @@ Future<bool> showConfirmSheet(
 }) async {
   final result = await showModalBottomSheet<bool>(
     context: context,
+    // Uzun matn (ogohlantirish bilan) kichik ekranda standart 9/16
+    // balandlikka sig'maydi: oyna matn bo'yicha o'sadi, sig'masa aylanadi
+    isScrollControlled: true,
     builder: (sheetContext) {
       final c = sheetContext.colors;
       final accent = destructive ? c.danger : c.brand;
       final accentSoft = destructive ? c.dangerSoft : c.brandSoft;
       return GlassSheet(
         child: SafeArea(
-          child: Padding(
+          child: SingleChildScrollView(
             padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
             child: Column(
               mainAxisSize: MainAxisSize.min,
